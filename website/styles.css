@@ -195,3 +195,7 @@ img { max-width: 100%; display: block; }
 .sh.copy { padding: 0 14px; }
 .sh.copy.ok { color: #6fd08c; border-color: #6fd08c; }
 .share-end { justify-content: center; margin: 28px 0 0; padding-top: 22px; border-top: 1px solid var(--line); }
+
+/* Facebook page button */
+.btn.fb-btn svg { width: 20px; height: 20px; }
+.btn.fb-btn:hover { border-color: #4f8cff; color: #4f8cff; }

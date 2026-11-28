@@ -25,7 +25,7 @@
       foot: "एक थियो: नेपालका कथा, नेपाली, अङ्ग्रेजी र हिन्दीमा।",
       notFound: "यो कथा भेटिएन।", videos: "भिडियो", stories: "कथा", loading: "कथा खुल्दैछ…", loadFail: "कथा खोल्न सकिएन। फेरि प्रयास गर्नुहोस्।",
       prev: "अघिल्लो कथा", next: "अर्को कथा",
-      share: "यो कथा सेयर गर्नुहोस्", shareBtn: "सेयर", copy: "लिङ्क कपी", copied: "लिङ्क कपी भयो!",
+      followFb: "Facebook मा फलो गर्नुहोस्", share: "यो कथा सेयर गर्नुहोस्", shareBtn: "सेयर", copy: "लिङ्क कपी", copied: "लिङ्क कपी भयो!",
       fb: {
         nav: "सुझाव / सच्याउनुहोस्", title: "सुझाव र सच्याइ",
         lead: "कथामा गल्ती भेट्नुभयो? नाम, ठाउँ वा घटना फरक सुन्नुभएको छ? नयाँ कथाको सुझाव छ? हामीलाई लेख्नुहोस्। हामी हरेक सन्देश पढ्छौँ।",
@@ -58,7 +58,7 @@
       foot: "Ek Thiyo: stories from Nepal, in Nepali, English and Hindi.",
       notFound: "We couldn't find that story.", videos: "videos", stories: "stories", loading: "Opening the story…", loadFail: "Couldn't load the story. Please try again.",
       prev: "Previous story", next: "Next story",
-      share: "Share this story", shareBtn: "Share", copy: "Copy link", copied: "Link copied!",
+      followFb: "Follow on Facebook", share: "Share this story", shareBtn: "Share", copy: "Copy link", copied: "Link copied!",
       fb: {
         nav: "Feedback / corrections", title: "Suggestions and corrections",
         lead: "Spotted a mistake in a story? Heard a name, place or event told differently? Have a story we should tell? Write to us. We read every message.",
@@ -91,7 +91,7 @@
       foot: "एक थियो: नेपाल की कहानियाँ, नेपाली, अंग्रेज़ी और हिन्दी में।",
       notFound: "यह कहानी नहीं मिली।", videos: "वीडियो", stories: "कहानियाँ", loading: "कहानी खुल रही है…", loadFail: "कहानी नहीं खुल सकी। फिर से कोशिश करें।",
       prev: "पिछली कहानी", next: "अगली कहानी",
-      share: "यह कहानी शेयर करें", shareBtn: "शेयर", copy: "लिंक कॉपी", copied: "लिंक कॉपी हो गया!",
+      followFb: "Facebook पर फ़ॉलो करें", share: "यह कहानी शेयर करें", shareBtn: "शेयर", copy: "लिंक कॉपी", copied: "लिंक कॉपी हो गया!",
       fb: {
         nav: "सुझाव / सुधार", title: "सुझाव और सुधार",
         lead: "कहानी में कोई ग़लती दिखी? कोई नाम, जगह या घटना अलग तरह से सुनी है? कोई नई कहानी सुझानी है? हमें लिखिए। हम हर संदेश पढ़ते हैं।",
@@ -241,6 +241,7 @@
           <div class="btns">
             <a class="btn primary" href="${ch.url}?sub_confirmation=1" target="_blank" rel="noopener">${ICON_YT}${t.subscribe}</a>
             <a class="btn" href="${ytList(ch.playlists[lang])}" target="_blank" rel="noopener">${ICON_LIST}${t.playlist}: ${LANG_NAME[lang]}</a>
+            ${ch.facebook ? `<a class="btn fb-btn" href="${ch.facebook}" target="_blank" rel="noopener">${ICON.fb}${t.followFb}</a>` : ""}
           </div>
         </div>
       </section>
