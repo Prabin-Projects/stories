@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ne">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>एउटै रूखको घर | Ek Thiyo</title>
+  <meta name="description" content="काठमाडौँको नाम एउटा घरबाट आयो। र त्यो घर एउटै रूखबाट बन्यो।">
+  <meta property="og:title" content="एउटै रूखको घर | Ek Thiyo">
+  <meta property="og:description" content="काठमाडौँको नाम एउटा घरबाट आयो। र त्यो घर एउटै रूखबाट बन्यो।">
+  <meta property="og:image" content="https://ekthiyo.netlify.app/img/covers/kasthamandap-ne.jpg">
+  <meta property="og:url" content="https://ekthiyo.netlify.app/ne/kasthamandap">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ek Thiyo | एक थियो">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0d0f14">
+  <link rel="icon" href="/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="/" data-link>
+        <img src="/img/logo.jpg" alt="" width="40" height="40">
+        <span class="brand-name">Ek Thiyo <span class="dev">एक थियो</span></span>
+      </a>
+      <nav class="langs" aria-label="Language">
+        <a href="/ne/" data-link data-lang="ne" lang="ne">नेपाली</a>
+        <a href="/en/" data-link data-lang="en" lang="en">English</a>
+        <a href="/hi/" data-link data-lang="hi" lang="hi">हिन्दी</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p id="foot-text"></p>
+      <p><a id="foot-feedback" href="/ne/feedback" data-link>Feedback</a> · <a id="foot-yt" href="https://www.youtube.com/@EkThiyo" target="_blank" rel="noopener">YouTube @EkThiyo</a></p>
+    </div>
+  </footer>
+
+  <!-- Netlify reads this hidden copy at deploy time to register the form. The visible form is drawn by app.js
+       and must keep the same name and field names. -->
+  <form name="story-feedback" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input name="bot-field">
+    <input name="kind">
+    <input name="story">
+    <input name="language">
+    <input name="paragraph">
+    <input name="name">
+    <input name="email">
+    <textarea name="quote"></textarea>
+    <textarea name="message"></textarea>
+    <input name="page">
+  </form>
+
+  <script src="/data/stories.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

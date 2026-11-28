@@ -177,3 +177,21 @@ img { max-width: 100%; display: block; }
 .fb-done { background: var(--card); border: 1px solid var(--accent); border-radius: var(--radius); padding: 22px; font-size: 18px; }
 .fb-done .btn { cursor: pointer; font-family: var(--ui); margin: 6px 8px 0 0; }
 .fb [hidden] { display: none !important; }
+
+/* share bar */
+.share { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 18px; }
+.share-label { color: var(--muted); font-size: 15px; }
+.share-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.sh { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 40px; height: 40px; padding: 0 10px;
+  border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--text); font: inherit; font-size: 15px;
+  text-decoration: none; cursor: pointer; transition: background .15s, border-color .15s, color .15s; }
+.sh svg { width: 20px; height: 20px; flex: none; }
+.sh:hover, .sh:focus-visible { border-color: var(--accent); color: var(--accent); }
+.sh.wa:hover { color: #25d366; border-color: #25d366; }
+.sh.fb:hover { color: #4f8cff; border-color: #4f8cff; }
+.sh.vb:hover { color: #9b7bf5; border-color: #9b7bf5; }
+.sh.native { background: var(--accent); border-color: var(--accent); color: #17120a; font-weight: 700; padding: 0 14px; }
+.sh.native:hover { color: #17120a; filter: brightness(1.08); }
+.sh.copy { padding: 0 14px; }
+.sh.copy.ok { color: #6fd08c; border-color: #6fd08c; }
+.share-end { justify-content: center; margin: 28px 0 0; padding-top: 22px; border-top: 1px solid var(--line); }

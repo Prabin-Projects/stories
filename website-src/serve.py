@@ -18,7 +18,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def send_head(self):
         path = self.translate_path(self.path.split("?", 1)[0])
         if not os.path.exists(path):
-            self.path = "/index.html"
+            # like Netlify: /en/murkatta -> en/murkatta.html, anything else -> index.html
+            clean = self.path.split("?", 1)[0].rstrip("/")
+            self.path = clean + ".html" if os.path.exists(path.rstrip("\\/") + ".html") else "/index.html"
         return super().send_head()
 
     def do_POST(self):

@@ -10,6 +10,7 @@ Ek Thiyo video ids from website-src/stories.json, and writes
   website/img/logo.jpg, banner.jpg, favicon.png
 The website/ folder is what Netlify publishes.
 """
+import html
 import json
 import re
 import sys
@@ -93,6 +94,54 @@ def site_images():
     banner.resize((1600, 900), Image.LANCZOS).save(OUT / "img" / "banner.jpg", quality=82, optimize=True)
 
 
+HOME_META = {
+    "ne": ("Ek Thiyo | एक थियो: नेपालका कथा", "भूतका कथा, लोककथा र पौराणिक कथा: नेपाली, अङ्ग्रेजी र हिन्दीमा। भिडियो हेर्नुहोस् वा कथा पढ्नुहोस्।"),
+    "en": ("Ek Thiyo | Stories from Nepal", "Ghost stories, folk tales and legends from Nepal, in Nepali, English and Hindi. Watch the video or read the story."),
+    "hi": ("Ek Thiyo | नेपाल की कहानियाँ", "नेपाल की भूतिया कहानियाँ, लोककथाएँ और पौराणिक कथाएँ: नेपाली, अंग्रेज़ी और हिन्दी में।"),
+}
+
+
+def with_meta(page: str, lang: str, title: str, desc: str, image: str, url: str, kind: str = "website") -> str:
+    """Put a page's own title, description and link-preview tags (Facebook, WhatsApp, X...) into the index.html template."""
+    a = lambda v: html.escape(v, quote=True)
+    page = re.sub(r'<html lang="[^"]*">', f'<html lang="{lang}">', page, count=1)
+    page = re.sub(r"<title>.*?</title>", f"<title>{a(title)}</title>", page, count=1, flags=re.S)
+    page = re.sub(r'\n\s*<meta (?:property="og:[^"]*"|name="twitter:[^"]*"|name="description")[^>]*>', "", page)
+    tags = [f'<meta name="description" content="{a(desc)}">',
+            f'<meta property="og:title" content="{a(title)}">',
+            f'<meta property="og:description" content="{a(desc)}">',
+            f'<meta property="og:image" content="{a(image)}">',
+            f'<meta property="og:url" content="{a(url)}">',
+            f'<meta property="og:type" content="{kind}">',
+            '<meta property="og:site_name" content="Ek Thiyo | एक थियो">',
+            '<meta name="twitter:card" content="summary_large_image">']
+    return page.replace("</title>", "</title>\n  " + "\n  ".join(tags), 1)
+
+
+def share_pages(stories, site: str):
+    """website/<lang>/<slug>.html (and <lang>/index.html): the same app page, but with that story's preview tags,
+    so a shared link shows the story's cover and title. Netlify serves /en/murkatta from en/murkatta.html."""
+    tpl_path = OUT / "index.html"
+    tpl = tpl_path.read_text(encoding="utf-8")
+    tpl_path.write_text(with_meta(tpl, "ne", *HOME_META["ne"], f"{site}/img/banner.jpg", f"{site}/"), encoding="utf-8")
+    n = 0
+    for lang in LANGS:
+        d = OUT / lang
+        if d.exists():
+            for old in d.glob("*.html"):
+                old.unlink()
+        d.mkdir(exist_ok=True)
+        (d / "index.html").write_text(
+            with_meta(tpl, lang, *HOME_META[lang], f"{site}/img/banner.jpg", f"{site}/{lang}/"), encoding="utf-8")
+        for s in stories:
+            img = s["cover"].get(lang) or s["cover"].get("ne") or "/img/banner.jpg"
+            page = with_meta(tpl, lang, f"{s['title'][lang]} | Ek Thiyo", s["blurb"][lang] or HOME_META[lang][1],
+                             site + img, f"{site}/{lang}/{s['slug']}", "article")
+            (d / f"{s['slug']}.html").write_text(page, encoding="utf-8")
+            n += 1
+    return n
+
+
 def main():
     cfg = json.loads((SRC / "stories.json").read_text(encoding="utf-8"))
     genre_of = {}
@@ -151,6 +200,11 @@ def main():
     js = "window.EKTHIYO = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n"
     (OUT / "data" / "stories.js").write_text(js, encoding="utf-8")
     site_images()
+    site = cfg["channel"].get("site", "").rstrip("/")
+    if site:
+        print(f"{share_pages(stories, site)} story pages with link previews for {site}")
+    else:
+        problems.append('stories.json channel.site is empty: no link-preview pages made')
     with_video = sum(1 for s in stories if s["videos"])
     print(f"{len(stories)} stories ({with_video} with Ek Thiyo videos) -> {OUT / 'data' / 'stories.js'} ({len(js) // 1024} KB)")
     for p in problems:

@@ -25,6 +25,7 @@
       foot: "एक थियो: नेपालका कथा, नेपाली, अङ्ग्रेजी र हिन्दीमा।",
       notFound: "यो कथा भेटिएन।", videos: "भिडियो", stories: "कथा", loading: "कथा खुल्दैछ…", loadFail: "कथा खोल्न सकिएन। फेरि प्रयास गर्नुहोस्।",
       prev: "अघिल्लो कथा", next: "अर्को कथा",
+      share: "यो कथा सेयर गर्नुहोस्", shareBtn: "सेयर", copy: "लिङ्क कपी", copied: "लिङ्क कपी भयो!",
       fb: {
         nav: "सुझाव / सच्याउनुहोस्", title: "सुझाव र सच्याइ",
         lead: "कथामा गल्ती भेट्नुभयो? नाम, ठाउँ वा घटना फरक सुन्नुभएको छ? नयाँ कथाको सुझाव छ? हामीलाई लेख्नुहोस्। हामी हरेक सन्देश पढ्छौँ।",
@@ -57,6 +58,7 @@
       foot: "Ek Thiyo: stories from Nepal, in Nepali, English and Hindi.",
       notFound: "We couldn't find that story.", videos: "videos", stories: "stories", loading: "Opening the story…", loadFail: "Couldn't load the story. Please try again.",
       prev: "Previous story", next: "Next story",
+      share: "Share this story", shareBtn: "Share", copy: "Copy link", copied: "Link copied!",
       fb: {
         nav: "Feedback / corrections", title: "Suggestions and corrections",
         lead: "Spotted a mistake in a story? Heard a name, place or event told differently? Have a story we should tell? Write to us. We read every message.",
@@ -89,6 +91,7 @@
       foot: "एक थियो: नेपाल की कहानियाँ, नेपाली, अंग्रेज़ी और हिन्दी में।",
       notFound: "यह कहानी नहीं मिली।", videos: "वीडियो", stories: "कहानियाँ", loading: "कहानी खुल रही है…", loadFail: "कहानी नहीं खुल सकी। फिर से कोशिश करें।",
       prev: "पिछली कहानी", next: "अगली कहानी",
+      share: "यह कहानी शेयर करें", shareBtn: "शेयर", copy: "लिंक कॉपी", copied: "लिंक कॉपी हो गया!",
       fb: {
         nav: "सुझाव / सुधार", title: "सुझाव और सुधार",
         lead: "कहानी में कोई ग़लती दिखी? कोई नाम, जगह या घटना अलग तरह से सुनी है? कोई नई कहानी सुझानी है? हमें लिखिए। हम हर संदेश पढ़ते हैं।",
@@ -110,6 +113,16 @@
   const ICON_YT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg>';
   const ICON_PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
   const ICON_LIST = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h12v2H3zm0 5h12v2H3zm0 5h8v2H3zm14-5v8l6-4z"/></svg>';
+
+  const ICON = {
+    share: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18 16.1c-.8 0-1.4.3-2 .8l-7.1-4.2c.1-.2.1-.5.1-.7s0-.5-.1-.7L16 7.2c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .2 0 .5.1.7L8 9.8C7.5 9.3 6.8 9 6 9c-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7.1 4.2c-.1.2-.1.4-.1.6 0 1.6 1.3 2.9 2.9 2.9s2.9-1.3 2.9-2.9-1.2-2.9-2.8-2.9z"/></svg>',
+    wa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path fill="currentColor" d="M9.2 7.5c-.3 0-.7.1-.9.5-.3.4-.9 1-.9 2.3s1 2.7 1.1 2.8c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.7 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3l-1.9-.9c-.3-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.6.1-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.4-.6-.4h-.4z"/></svg>',
+    fb: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg>',
+    viber: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>',
+    x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>',
+    link: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a1 1 0 1 1 1.4 1.4L12 13.4a1 1 0 0 1-1.4 0zM8.5 20.5a4 4 0 0 1-2.8-6.8l2.1-2.1 1.4 1.4-2.1 2.1a2 2 0 0 0 2.8 2.8l2.1-2.1 1.4 1.4-2.1 2.1a4 4 0 0 1-2.8 1.2zm8.1-7.1-1.4-1.4 2.1-2.1a2 2 0 0 0-2.8-2.8l-2.1 2.1-1.4-1.4 2.1-2.1a4 4 0 0 1 5.7 5.7l-2.2 2z"/></svg>'
+  };
+  const IS_MOBILE = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
 
   const main = document.getElementById("main");
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -258,6 +271,28 @@
     document.getElementById("q").addEventListener("input", (e) => { ui.q = e.target.value; renderGrid(lang); });
   }
 
+  // Share links point at the story's own page, which carries its own preview picture and title (made by build.py).
+  function shareBar(s, lang, where) {
+    const t = T[lang];
+    const url = `${location.origin}/${lang}/${s.slug}`;
+    const title = s.title[lang];
+    const msg = `${title}: ${url}`;
+    const e = encodeURIComponent;
+    const item = (cls, href, icon, label) =>
+      `<a class="sh ${cls}" href="${href}" target="_blank" rel="noopener" aria-label="${esc(label)}" title="${esc(label)}">${icon}</a>`;
+    return `<div class="share share-${where}" lang="${lang}" data-url="${esc(url)}" data-title="${esc(title)}">
+      <span class="share-label">${t.share}</span>
+      <div class="share-btns">
+        ${navigator.share ? `<button type="button" class="sh native" data-share-native>${ICON.share}<span>${t.shareBtn}</span></button>` : ""}
+        ${item("wa", `https://wa.me/?text=${e(msg)}`, ICON.wa, "WhatsApp")}
+        ${item("fb", `https://www.facebook.com/sharer/sharer.php?u=${e(url)}`, ICON.fb, "Facebook")}
+        ${IS_MOBILE ? item("vb", `viber://forward?text=${e(msg)}`, ICON.viber, "Viber") : ""}
+        ${item("x", `https://x.com/intent/tweet?text=${e(title)}&url=${e(url)}`, ICON.x, "X")}
+        <button type="button" class="sh copy" data-copy>${ICON.link}<span>${t.copy}</span></button>
+      </div>
+    </div>`;
+  }
+
   async function loadText(slug) {
     if (textCache[slug]) return textCache[slug];
     const r = await fetch(`/data/text/${slug}.json`);
@@ -305,6 +340,7 @@
             ${out ? `<a href="${ytWatch(v.id)}" target="_blank" rel="noopener">${t.openYT} ↗</a>` : ""}
           </div>
           <div class="pills" role="group" aria-label="${esc(t.alsoIn)}">${pills}</div>
+          ${shareBar(s, lang, "top")}
         </header>
         <div class="text" id="text" lang="${lang}" aria-live="polite"><p class="muted">${t.loading}</p></div>
         <p class="fix-link" lang="${lang}"><a href="/${lang}/feedback?story=${s.slug}" data-link>✎ ${t.fb.onStory}</a></p>
@@ -330,7 +366,7 @@
       const el = document.getElementById("text");
       if (!el || location.pathname !== `/${lang}/${slug}`) return;
       const paras = text[lang] || [];
-      el.innerHTML = paras.map((p) => `<p>${p.map(esc).join(" ")}</p>`).join("") + `<div class="rule" aria-hidden="true">✦ ✦ ✦</div>`;
+      el.innerHTML = paras.map((p) => `<p>${p.map(esc).join(" ")}</p>`).join("") + `<div class="rule" aria-hidden="true">✦ ✦ ✦</div>` + shareBar(s, lang, "end");
     }).catch(() => {
       const el = document.getElementById("text");
       if (el) el.innerHTML = `<p class="muted">${t.loadFail}</p>`;
@@ -472,6 +508,29 @@
       ui.genre = chip.dataset.genre;
       document.querySelectorAll(".chip").forEach((c) => { const on = c === chip; c.classList.toggle("on", on); c.setAttribute("aria-pressed", on); });
       renderGrid(document.documentElement.lang);
+      return;
+    }
+    const native = e.target.closest("[data-share-native]");
+    if (native) {
+      const box = native.closest(".share");
+      navigator.share({ title: box.dataset.title, url: box.dataset.url }).catch(() => {});
+      return;
+    }
+    const copy = e.target.closest("[data-copy]");
+    if (copy) {
+      const box = copy.closest(".share"), label = copy.querySelector("span"), t = T[box.lang] || T.en;
+      const done = () => {
+        label.textContent = t.copied; copy.classList.add("ok");
+        setTimeout(() => { label.textContent = t.copy; copy.classList.remove("ok"); }, 2000);
+      };
+      const fallback = () => {
+        const ta = document.createElement("textarea");
+        ta.value = box.dataset.url; document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); done(); } catch (err) { window.prompt(t.copy, box.dataset.url); }
+        ta.remove();
+      };
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(box.dataset.url).then(done, fallback);
+      else fallback();
       return;
     }
     const fs = e.target.closest("[data-fs]");
