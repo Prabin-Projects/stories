@@ -1,0 +1,21 @@
+# Netlify settings when the site is deployed from the GitHub repo.
+# The site is plain static files in website/ (built on your PC by website-src/build.py), so no build command.
+[build]
+  publish = "website"
+  command = ""
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

@@ -1,0 +1,46 @@
+{
+  "_help": [
+    "Run after any change:  python ekthiyo-channel/website-src/build.py",
+    "Stories are found automatically in stories/NN-slug, ekthiyo-channel/stories/NN-slug and ekthiyo-channel/uploads/NN-slug (titles from UPLOAD.md line 1 and script.hi.txt line 1, text from script.txt / script.en.txt / script.hi.txt).",
+    "When a story's video goes up on Ek Thiyo, add it under 'videos' with the slug (folder name without the number). 'release' is when it goes public: before that the site shows 'Video coming soon'.",
+    "Only put Ek Thiyo channel videos here (they must be public or scheduled, and embeddable)."
+  ],
+  "channel": {
+    "name": "Ek Thiyo | एक थियो",
+    "handle": "@EkThiyo",
+    "url": "https://www.youtube.com/@EkThiyo",
+    "playlists": {
+      "ne": "PLN5Zbe_QmbhM",
+      "en": "PLQFR-Bb7uj3A",
+      "hi": "PLXxIP12mjSEs",
+      "bhoot": "PLYGbUeWjw97o"
+    }
+  },
+  "genres": {
+    "ghost": ["mugling-kichkandi", "pul-muni-ki-kichkandi", "chhauda", "murkatta", "ranke-bhoot", "rani-pokhari", "bir-masan", "ban-jhakri", "kawancha", "pandhero", "khyak", "lakhe", "gurumapa"],
+    "folk": ["yeti", "dhon-cholecha", "sunkeshari", "yomari", "tilmadhav", "phewa-tal", "jato-ko-geet", "muna-madan", "gudne-pharsi", "sumnima-paruhang", "bisket-nag", "hariti-ajima", "gai-jatra", "ghode-jatra"],
+    "_default": "legend"
+  },
+  "videos": {
+    "murkatta": {
+      "ne": { "id": "AhY18dUNrbY", "title": "टाउको नभएको यात्री सँगै हिँड्यो… | Murkatta Ko Katha", "release": "2026-11-27T07:15:15-08:00", "seconds": 497 },
+      "en": { "id": "23XEGJN-138", "title": "He Walked Beside Me… With No Head | Nepali Ghost Story", "release": "2026-11-27T12:00:21-08:00", "seconds": 521 },
+      "hi": { "id": "B1RCWyMsgvE", "title": "बिना सिर का मुसाफ़िर साथ चला… | Murkatta Ki Kahani", "release": "2026-11-27T08:45:11-08:00", "seconds": 520 }
+    },
+    "pul-muni-ki-kichkandi": {
+      "ne": { "id": "b8hqnhziE-U", "title": "राति पुलमा कसले बोलायो? | Kichkandi Ko Katha", "release": "2026-11-26T07:15:17-08:00", "seconds": 806 },
+      "en": { "id": "qV4dapbhkEk", "title": "The Woman on the Bridge Had Backwards Feet | Ghost Story", "release": "2026-11-27T01:56:33-08:00", "seconds": 858 },
+      "hi": { "id": "0xrlI-AiGc8", "title": "रात को पुल पर किसने पुकारा? | Kichkandi Ki Kahani", "release": "2026-11-27T05:15:23-08:00", "seconds": 881 }
+    },
+    "chhauda": {
+      "ne": { "id": "Y-bxkOMyMUI", "title": "काठमाडौँको भाडाको कोठा | Chhauda Bhoot Ko Katha", "release": "2026-11-25T07:15:27-08:00", "seconds": 732 },
+      "en": { "id": "lC5E2v0SSw8", "title": "Every Night Our Daughter Played With Someone | Ghost Story", "release": "2026-11-26T11:00:19-08:00", "seconds": 671 },
+      "hi": { "id": "wuRos87Uc70", "title": "हमारी बेटी रात को किसके साथ खेलती थी? | Chhauda Ki Kahani", "release": "2026-11-26T07:15:25-08:00", "seconds": 714 }
+    },
+    "mugling-kichkandi": {
+      "ne": { "id": "tuxJ5owUtrY", "title": "राति मुग्लिनको मोडमा बस नरोक्नू! | Kichkandi Ko Katha", "release": "2026-11-24T07:15:12-08:00", "seconds": 685 },
+      "en": { "id": "2VEDeANWUKQ", "title": "Never Stop the Bus at This Bend | Nepali Ghost Story", "release": "2026-11-25T12:00:17-08:00", "seconds": 662 },
+      "hi": { "id": "VJJ35lPb_Bo", "title": "उसके पैर उल्टे थे… | Nepal Highway Ki Kichkandi", "release": "2026-11-25T07:15:22-08:00", "seconds": 680 }
+    }
+  }
+}

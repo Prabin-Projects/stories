@@ -1,0 +1,11 @@
+# This repo holds ONLY the website. Everything else in ekthiyo-channel/
+# (stories, uploads, audio, video, channel files) stays on this PC.
+/*
+!/.gitignore
+!/netlify.toml
+!/website/
+!/website-src/
+
+# local test output
+website-src/local-form-submissions.log
+__pycache__/
