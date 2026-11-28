@@ -133,7 +133,7 @@
   const textCache = {};
   const ui = { genre: "all", q: "" };   // home filters, kept while browsing
 
-  const isOut = (v) => !!v && (!v.release || new Date(v.release).getTime() <= Date.now());
+  const isOut = (v) => !!v && !!v.release && new Date(v.release).getTime() <= Date.now();
   const fmtDate = (iso, lang) => {
     try { return new Date(iso).toLocaleDateString(LOCALE[lang], { year: "numeric", month: "long", day: "numeric" }); }
     catch (e) { return String(iso).slice(0, 10); }
@@ -322,7 +322,7 @@
            <span class="play">${ICON_PLAY}</span>
          </button>`;
     } else {
-      const when = v ? `${t.soonOn}: ${fmtDate(v.release, lang)}` : t.noVideo;
+      const when = v && v.release ? `${t.soonOn}: ${fmtDate(v.release, lang)}` : t.noVideo;
       player = `<img src="${coverOf(s, lang)}" alt=""><div class="soon-box" lang="${lang}"><span>${when}</span>
         <a class="btn primary" href="${DATA.channel.url}?sub_confirmation=1" target="_blank" rel="noopener">${ICON_YT}${t.subscribe}</a></div>`;
     }

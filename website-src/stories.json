@@ -24,6 +24,14 @@
     "_default": "legend"
   },
   "videos": {
+    "ranke-bhoot": {
+      "ne": { "id": "sIMnQHKMThI", "title": "ती बत्ती कहिल्यै नगन्नू! | Ranke Bhoot Ko Katha", "release": null, "seconds": 718 },
+      "en": { "id": "r9_jFG4TTSY", "title": "Never Count the Lights in the Woods | Nepali Ghost Story", "release": null, "seconds": 728 },
+      "hi": { "id": "X8PlRfYQtsQ", "title": "उन बत्तियों को मत गिनना! | Ranke Bhoot Ki Kahani", "release": null, "seconds": 762 }
+    },
+    "rani-pokhari": {
+      "ne": { "id": "iBVkZaCH28w", "title": "मध्यरातपछि पोखरीमा को रुन्छ? | Rani Pokhari Ko Katha", "release": null, "seconds": 839 }
+    },
     "murkatta": {
       "ne": { "id": "AhY18dUNrbY", "title": "टाउको नभएको यात्री सँगै हिँड्यो… | Murkatta Ko Katha", "release": "2026-11-27T07:15:15-08:00", "seconds": 497 },
       "en": { "id": "23XEGJN-138", "title": "He Walked Beside Me… With No Head | Nepali Ghost Story", "release": "2026-11-27T12:00:21-08:00", "seconds": 521 },
