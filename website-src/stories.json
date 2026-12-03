@@ -19,38 +19,395 @@
     }
   },
   "genres": {
-    "ghost": ["mugling-kichkandi", "pul-muni-ki-kichkandi", "chhauda", "murkatta", "ranke-bhoot", "rani-pokhari", "bir-masan", "ban-jhakri", "kawancha", "pandhero", "khyak", "lakhe", "gurumapa"],
-    "folk": ["yeti", "dhon-cholecha", "sunkeshari", "yomari", "tilmadhav", "phewa-tal", "jato-ko-geet", "muna-madan", "gudne-pharsi", "sumnima-paruhang", "bisket-nag", "hariti-ajima", "gai-jatra", "ghode-jatra"],
+    "ghost": [
+      "mugling-kichkandi",
+      "pul-muni-ki-kichkandi",
+      "chhauda",
+      "murkatta",
+      "ranke-bhoot",
+      "rani-pokhari",
+      "bir-masan",
+      "ban-jhakri",
+      "kawancha",
+      "pandhero",
+      "khyak",
+      "lakhe",
+      "gurumapa"
+    ],
+    "folk": [
+      "yeti",
+      "dhon-cholecha",
+      "sunkeshari",
+      "yomari",
+      "tilmadhav",
+      "phewa-tal",
+      "jato-ko-geet",
+      "muna-madan",
+      "gudne-pharsi",
+      "sumnima-paruhang",
+      "bisket-nag",
+      "hariti-ajima",
+      "gai-jatra",
+      "ghode-jatra"
+    ],
     "_default": "legend"
   },
   "videos": {
     "ranke-bhoot": {
-      "ne": { "id": "sIMnQHKMThI", "title": "ती बत्ती कहिल्यै नगन्नू! | Ranke Bhoot Ko Katha", "release": null, "seconds": 718 },
-      "en": { "id": "r9_jFG4TTSY", "title": "Never Count the Lights in the Woods | Nepali Ghost Story", "release": null, "seconds": 728 },
-      "hi": { "id": "X8PlRfYQtsQ", "title": "उन बत्तियों को मत गिनना! | Ranke Bhoot Ki Kahani", "release": null, "seconds": 762 }
+      "ne": {
+        "id": "sIMnQHKMThI",
+        "title": "ती बत्ती कहिल्यै नगन्नू! | Ranke Bhoot Ko Katha",
+        "release": null,
+        "seconds": 718
+      },
+      "en": {
+        "id": "r9_jFG4TTSY",
+        "title": "Never Count the Lights in the Woods | Nepali Ghost Story",
+        "release": null,
+        "seconds": 728
+      },
+      "hi": {
+        "id": "X8PlRfYQtsQ",
+        "title": "उन बत्तियों को मत गिनना! | Ranke Bhoot Ki Kahani",
+        "release": null,
+        "seconds": 762
+      }
     },
     "rani-pokhari": {
-      "ne": { "id": "iBVkZaCH28w", "title": "मध्यरातपछि पोखरीमा को रुन्छ? | Rani Pokhari Ko Katha", "release": null, "seconds": 839 }
+      "ne": {
+        "id": "iBVkZaCH28w",
+        "title": "मध्यरातपछि पोखरीमा को रुन्छ? | Rani Pokhari Ko Katha",
+        "release": null,
+        "seconds": 839
+      },
+      "hi": {
+        "id": "uinKAV5zqhI",
+        "title": "आधी रात के बाद कौन रोता है? | Rani Pokhari Ki Kahani",
+        "release": "2026-12-02T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "0NhPA6eoPuA",
+        "title": "Who Cries at the Pond at Midnight? | Rani Pokhari Legend",
+        "release": "2026-12-03T04:45:00+05:45",
+        "seconds": null
+      }
     },
     "murkatta": {
-      "ne": { "id": "AhY18dUNrbY", "title": "टाउको नभएको यात्री सँगै हिँड्यो… | Murkatta Ko Katha", "release": "2026-11-27T07:15:15-08:00", "seconds": 497 },
-      "en": { "id": "23XEGJN-138", "title": "He Walked Beside Me… With No Head | Nepali Ghost Story", "release": "2026-11-27T12:00:21-08:00", "seconds": 521 },
-      "hi": { "id": "B1RCWyMsgvE", "title": "बिना सिर का मुसाफ़िर साथ चला… | Murkatta Ki Kahani", "release": "2026-11-27T08:45:11-08:00", "seconds": 520 }
+      "ne": {
+        "id": "AhY18dUNrbY",
+        "title": "टाउको नभएको यात्री सँगै हिँड्यो… | Murkatta Ko Katha",
+        "release": "2026-11-27T07:15:15-08:00",
+        "seconds": 497
+      },
+      "en": {
+        "id": "23XEGJN-138",
+        "title": "He Walked Beside Me… With No Head | Nepali Ghost Story",
+        "release": "2026-11-27T12:00:21-08:00",
+        "seconds": 521
+      },
+      "hi": {
+        "id": "B1RCWyMsgvE",
+        "title": "बिना सिर का मुसाफ़िर साथ चला… | Murkatta Ki Kahani",
+        "release": "2026-11-27T08:45:11-08:00",
+        "seconds": 520
+      }
     },
     "pul-muni-ki-kichkandi": {
-      "ne": { "id": "b8hqnhziE-U", "title": "राति पुलमा कसले बोलायो? | Kichkandi Ko Katha", "release": "2026-11-26T07:15:17-08:00", "seconds": 806 },
-      "en": { "id": "qV4dapbhkEk", "title": "The Woman on the Bridge Had Backwards Feet | Ghost Story", "release": "2026-11-27T01:56:33-08:00", "seconds": 858 },
-      "hi": { "id": "0xrlI-AiGc8", "title": "रात को पुल पर किसने पुकारा? | Kichkandi Ki Kahani", "release": "2026-11-27T05:15:23-08:00", "seconds": 881 }
+      "ne": {
+        "id": "b8hqnhziE-U",
+        "title": "राति पुलमा कसले बोलायो? | Kichkandi Ko Katha",
+        "release": "2026-11-26T07:15:17-08:00",
+        "seconds": 806
+      },
+      "en": {
+        "id": "qV4dapbhkEk",
+        "title": "The Woman on the Bridge Had Backwards Feet | Ghost Story",
+        "release": "2026-11-27T01:56:33-08:00",
+        "seconds": 858
+      },
+      "hi": {
+        "id": "0xrlI-AiGc8",
+        "title": "रात को पुल पर किसने पुकारा? | Kichkandi Ki Kahani",
+        "release": "2026-11-27T05:15:23-08:00",
+        "seconds": 881
+      }
     },
     "chhauda": {
-      "ne": { "id": "Y-bxkOMyMUI", "title": "काठमाडौँको भाडाको कोठा | Chhauda Bhoot Ko Katha", "release": "2026-11-25T07:15:27-08:00", "seconds": 732 },
-      "en": { "id": "lC5E2v0SSw8", "title": "Every Night Our Daughter Played With Someone | Ghost Story", "release": "2026-11-26T11:00:19-08:00", "seconds": 671 },
-      "hi": { "id": "wuRos87Uc70", "title": "हमारी बेटी रात को किसके साथ खेलती थी? | Chhauda Ki Kahani", "release": "2026-11-26T07:15:25-08:00", "seconds": 714 }
+      "ne": {
+        "id": "Y-bxkOMyMUI",
+        "title": "काठमाडौँको भाडाको कोठा | Chhauda Bhoot Ko Katha",
+        "release": "2026-11-25T07:15:27-08:00",
+        "seconds": 732
+      },
+      "en": {
+        "id": "lC5E2v0SSw8",
+        "title": "Every Night Our Daughter Played With Someone | Ghost Story",
+        "release": "2026-11-26T11:00:19-08:00",
+        "seconds": 671
+      },
+      "hi": {
+        "id": "wuRos87Uc70",
+        "title": "हमारी बेटी रात को किसके साथ खेलती थी? | Chhauda Ki Kahani",
+        "release": "2026-11-26T07:15:25-08:00",
+        "seconds": 714
+      }
     },
     "mugling-kichkandi": {
-      "ne": { "id": "tuxJ5owUtrY", "title": "राति मुग्लिनको मोडमा बस नरोक्नू! | Kichkandi Ko Katha", "release": "2026-11-24T07:15:12-08:00", "seconds": 685 },
-      "en": { "id": "2VEDeANWUKQ", "title": "Never Stop the Bus at This Bend | Nepali Ghost Story", "release": "2026-11-25T12:00:17-08:00", "seconds": 662 },
-      "hi": { "id": "VJJ35lPb_Bo", "title": "उसके पैर उल्टे थे… | Nepal Highway Ki Kichkandi", "release": "2026-11-25T07:15:22-08:00", "seconds": 680 }
+      "ne": {
+        "id": "tuxJ5owUtrY",
+        "title": "राति मुग्लिनको मोडमा बस नरोक्नू! | Kichkandi Ko Katha",
+        "release": "2026-11-24T07:15:12-08:00",
+        "seconds": 685
+      },
+      "en": {
+        "id": "2VEDeANWUKQ",
+        "title": "Never Stop the Bus at This Bend | Nepali Ghost Story",
+        "release": "2026-11-25T12:00:17-08:00",
+        "seconds": 662
+      },
+      "hi": {
+        "id": "VJJ35lPb_Bo",
+        "title": "उसके पैर उल्टे थे… | Nepal Highway Ki Kichkandi",
+        "release": "2026-11-25T07:15:22-08:00",
+        "seconds": 680
+      }
+    },
+    "bir-masan": {
+      "ne": {
+        "id": "ekcti1xwK7E",
+        "title": "घाटबाट उसको पछि को आयो? | Bir Masan Ko Katha",
+        "release": "2026-12-02T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "8Ap88_gBBuQ",
+        "title": "घाट से उसके पीछे कौन आया? | Bir Masan Ki Kahani",
+        "release": "2026-12-03T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "2wDsPi0CJF0",
+        "title": "Something Followed Him Home | Bir Masan Ghost Story",
+        "release": "2026-12-04T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "bisket-nag": {
+      "ne": {
+        "id": "OGFj2YuHCVo",
+        "title": "बिहेको रात दुई नाग निस्किए! | Bisket Jatra Ko Katha",
+        "release": "2026-12-03T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "pTgaU_jVvys",
+        "title": "शादी की रात निकले दो नाग! | Bisket Jatra Ki Kahani",
+        "release": "2026-12-04T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "yRIGftnW3Vk",
+        "title": "The Princess and the Cursed Wedding | Bisket Jatra Legend",
+        "release": "2026-12-05T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "ban-jhakri": {
+      "ne": {
+        "id": "LzC_JBvsicU",
+        "title": "जङ्गलबाट केटो किन फर्केन? | Ban Jhakri Ko Katha",
+        "release": "2026-12-04T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "aqB-pz4ZJq0",
+        "title": "जंगल में गायब हुआ बच्चा | Ban Jhakri Ki Kahani",
+        "release": "2026-12-05T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "wpXIJYPlRjM",
+        "title": "The Forest Spirit Who Took a Boy | Ban Jhakri Folk Tale",
+        "release": "2026-12-06T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "lakhe": {
+      "ne": {
+        "id": "XvXso1wYrG8",
+        "title": "राक्षस कि रक्षक? | Lakhe Ko Katha",
+        "release": "2026-12-05T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "DHzEir7GKtY",
+        "title": "राक्षस या रक्षक? | Lakhe Ki Kahani",
+        "release": "2026-12-06T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "5bK5Qaoa0ME",
+        "title": "A Demon Who Protects a City? | Lakhe Legend from Nepal",
+        "release": "2026-12-07T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "gurumapa": {
+      "ne": {
+        "id": "TcBCf7gfwHE",
+        "title": "राक्षसलाई अझै भोज दिइन्छ! | Gurumapa Ko Katha",
+        "release": "2026-12-06T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "RliUSKgTsCc",
+        "title": "राक्षस को आज भी भोज क्यों? | Gurumapa Ki Kahani",
+        "release": "2026-12-07T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "FWEac49SFhU",
+        "title": "Why Kathmandu Still Feeds an Ogre | Gurumapa Legend",
+        "release": "2026-12-08T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "khyak": {
+      "ne": {
+        "id": "OyOZeJWlRqE",
+        "title": "भर्‍याङ मुनि को बस्छ? | Khyak Ko Katha",
+        "release": "2026-12-07T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "ehkZvh1SAPQ",
+        "title": "सीढ़ियों के नीचे कौन रहता है? | Khyak Ki Kahani",
+        "release": "2026-12-08T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "eu_n7zGpmCg",
+        "title": "Who Lives Under the Stairs? | The Khyak Folk Tale",
+        "release": "2026-12-09T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "kawancha": {
+      "ne": {
+        "id": "eASOUF47OlU",
+        "title": "साँझको घण्टीपछि गल्लीमा को हिँड्छ? | Kawancha Ko Katha",
+        "release": "2026-12-08T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "OVaWYiUqx5o",
+        "title": "गली में खट-खट कौन करता है? | Kawancha Ki Kahani",
+        "release": "2026-12-09T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "RqICBPcxgLA",
+        "title": "Who Walks Patan's Alleys After Dark? | Kawancha Tale",
+        "release": "2026-12-10T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "pandhero": {
+      "ne": {
+        "id": "tJNG8pzDWcM",
+        "title": "साँझपछि पँधेरोमा को पानी भर्छे? | Pandhero Ko Bhoot",
+        "release": "2026-12-09T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "ihyqsur93ts",
+        "title": "शाम के बाद पनघट पर कौन? | Bhootiya Kahani",
+        "release": "2026-12-10T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "aycSikXEBOc",
+        "title": "At the Water Spout After Dark | A Nepali Village Ghost Story",
+        "release": "2026-12-11T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "yeti": {
+      "ne": {
+        "id": "fBSAb3nbhXc",
+        "title": "हिउँको आँधीमा यतीले बचायो! | Yeti Ko Katha",
+        "release": "2026-12-10T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "LbwydzHy1pw",
+        "title": "बर्फ़ीले तूफ़ान में यति ने बचाया! | Yeti Ki Kahani",
+        "release": "2026-12-11T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "rYhuhgLCeuo",
+        "title": "Lost in a Blizzard, Saved by a Yeti | Himalayan Folk Tale",
+        "release": "2026-12-12T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "dhon-cholecha": {
+      "ne": {
+        "id": "jaNR4QwHPNs",
+        "title": "बाख्रीको हाडबाट उम्रियो जादुई रूख! | Dhon Cholecha Ko Katha",
+        "release": "2026-12-11T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "a8HqVPMuS3s",
+        "title": "बकरी की हड्डी से उगा जादुई पेड़! | Dhon Cholecha Ki Kahani",
+        "release": "2026-12-12T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "ofUcLAttvac",
+        "title": "Her Only Friend Was a Goat | A Magic Tree Folk Tale",
+        "release": "2026-12-13T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "sunkeshari": {
+      "ne": {
+        "id": "p452rHr3YTI",
+        "title": "खोलामा बग्यो सुनको कपाल! | Sunkeshari Rani Ko Katha",
+        "release": "2026-12-12T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "nwPzJiFgh0k",
+        "title": "नदी में बहा सोने का बाल! | Sunkeshari Rani Ki Kahani",
+        "release": "2026-12-13T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "sO498p2iAAk",
+        "title": "A Golden Hair Floated Down a River | Sunkeshari Fairy Tale",
+        "release": "2026-12-14T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "yomari": {
+      "ne": {
+        "id": "-L01_lE5tlE",
+        "title": "ढोकामा आएको माग्ने को थियो? | Yomari Ko Katha",
+        "release": "2026-12-13T19:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "tilmadhav": {
+      "ne": {
+        "id": "gPszr62Hftg",
+        "title": "तिलको डालो किन रित्तिएन? | Tilmadhav Ko Katha",
+        "release": "2026-12-14T19:45:00+05:45",
+        "seconds": null
+      }
     }
   }
 }
