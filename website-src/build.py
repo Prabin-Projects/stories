@@ -13,6 +13,8 @@ The website/ folder is what Netlify publishes.
 import html
 import json
 import re
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -92,6 +94,35 @@ def site_images():
     logo.resize((32, 32), Image.LANCZOS).save(OUT / "img" / "favicon.png")
     banner = Image.open(CH / "channel" / "banner.png").convert("RGB")
     banner.resize((1600, 900), Image.LANCZOS).save(OUT / "img" / "banner.jpg", quality=82, optimize=True)
+
+
+def fill_video_facts(stories, folders):
+    """Complete video entries from video-facts.json (keyed by YouTube id; its values win over stories.json).
+    The uploader (youtube/ekthiyo_yt.py) saves stories.json with "seconds": null and can overwrite edits made there,
+    so corrections live in video-facts.json. Missing lengths are read once from the rendered mp4 and remembered."""
+    path = SRC / "video-facts.json"
+    facts = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    added = 0
+    for s in stories:
+        for lang, v in s["videos"].items():
+            known = facts.get(v["id"], {})
+            if not v.get("seconds") and not known.get("seconds") and shutil.which("ffprobe"):
+                name = folders[s["slug"]].name
+                # same story folder name can sit in stories/ or uploads/; take whichever still has the video
+                for root in reversed(ROOTS):
+                    mp4 = root / name / "out" / (name + ("" if lang == "ne" else f"-{lang}") + ".mp4")
+                    if not mp4.exists():
+                        continue
+                    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
+                                       capture_output=True, text=True)
+                    if r.returncode == 0 and r.stdout.strip():
+                        known = facts.setdefault(v["id"], {})
+                        known["seconds"] = round(float(r.stdout))
+                        added += 1
+                        break
+            v.update(known)
+    if added:
+        path.write_text(json.dumps(facts, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 HOME_META = {
@@ -183,6 +214,12 @@ def main():
     for slug in cfg["videos"]:
         if slug not in folders:
             problems.append(f"videos entry '{slug}' has no story folder")
+
+    fill_video_facts(stories, folders)
+    for s in stories:
+        for lang, v in s["videos"].items():
+            if not v.get("release"):
+                problems.append(f"{s['slug']} {lang}: video {v['id']} has no release date, the site will not show it")
 
     # story text goes into one small JSON per story, loaded when the story is opened
     text_dir = OUT / "data" / "text"

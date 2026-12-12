@@ -184,7 +184,7 @@
   function card(s, lang) {
     const v = s.videos[lang], t = T[lang];
     const badge = isOut(v)
-      ? `<span class="dur">▶ ${mins(v.seconds)} ${t.min}</span>`
+      ? `<span class="dur">▶${v.seconds ? ` ${mins(v.seconds)} ${t.min}` : ""}</span>`
       : `<span class="dur read">📖 ${readMin(s, lang)} ${t.readMin}</span>`;
     return `<a class="card" href="/${lang}/${s.slug}" data-link>
       <div class="thumb"><img src="${coverOf(s, lang)}" alt="" loading="lazy" width="640" height="360">${badge}</div>
@@ -336,7 +336,7 @@
           <h1>${esc(s.title[lang])}</h1>
           ${out ? `<p class="yt-title">${esc(v.title)}</p>` : ""}
           <div class="story-meta">
-            ${out ? `<span>${fmtDate(v.release, lang)}</span><span>▶ ${mins(v.seconds)} ${t.min}</span>` : ""}
+            ${out ? `<span>${fmtDate(v.release, lang)}</span>${v.seconds ? `<span>▶ ${mins(v.seconds)} ${t.min}</span>` : ""}` : ""}
             <span>📖 ${readMin(s, lang)} ${t.readMin}</span>
             ${out ? `<a href="${ytWatch(v.id)}" target="_blank" rel="noopener">${t.openYT} ↗</a>` : ""}
           </div>

@@ -26,6 +26,9 @@ One-time setup after the first deploy:
 Free plan: 100 submissions a month. Locally, `serve.py` saves test submissions to `website-src/local-form-submissions.log` instead.
 
 ## When a new video goes up on Ek Thiyo
+The uploader (`youtube/ekthiyo_yt.py`) adds each video it schedules to `stories.json`; start at step 2 for those.
+Corrections (length, date, title) go in `video-facts.json`, which wins over `stories.json`; `build.py` fills in lengths.
+
 1. Add it to `stories.json` under `videos`, keyed by the story slug (the folder name without the number),
    with `id`, `title`, `release` (when it goes public) and `seconds` for `ne`, `en` and `hi`.
 2. Run `python ekthiyo-channel/website-src/build.py`

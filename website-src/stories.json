@@ -399,6 +399,18 @@
         "title": "ढोकामा आएको माग्ने को थियो? | Yomari Ko Katha",
         "release": "2026-12-13T19:45:00+05:45",
         "seconds": null
+      },
+      "hi": {
+        "id": "Btv30uks4O8",
+        "title": "दरवाज़े पर आया भिखारी कौन था? | Yomari Ki Kahani",
+        "release": "2026-12-14T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "NFbigB5HEkw",
+        "title": "The Beggar at the Door Was a God | The First Yomari",
+        "release": "2026-12-15T04:45:00+05:45",
+        "seconds": null
       }
     },
     "tilmadhav": {
@@ -406,6 +418,246 @@
         "id": "gPszr62Hftg",
         "title": "तिलको डालो किन रित्तिएन? | Tilmadhav Ko Katha",
         "release": "2026-12-14T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "bBnDm6oyefU",
+        "title": "तिल की टोकरी ख़ाली क्यों नहीं हुई? | Tilmadhav Ki Kahani",
+        "release": "2026-12-15T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "vrKlgE5FVwA",
+        "title": "A Sesame Basket That Never Emptied | Tilmadhav Legend",
+        "release": "2026-12-16T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "phewa-tal": {
+      "ne": {
+        "id": "3McDEdDgaA4",
+        "title": "तालमुनि डुबेको गाउँ! | Phewa Tal Ko Katha",
+        "release": "2026-12-15T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "a0T8iu_xO1Y",
+        "title": "बूढ़ी अम्मा को सबने भगाया… | Phewa Lake Ki Kahani",
+        "release": "2026-12-16T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "h-vl1W-Sr7M",
+        "title": "The Old Woman Every Door Refused | Phewa Lake Legend",
+        "release": "2026-12-17T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "jato-ko-geet": {
+      "ne": {
+        "id": "apS4L7KZak0",
+        "title": "जाँतोमा आमाको आवाज! | Jato Ko Geet | Lok Katha",
+        "release": "2026-12-17T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "oTIvQ9QSqNo",
+        "title": "चक्की में माँ की आवाज़! | Nepal Ki Lok Katha",
+        "release": "2026-12-18T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "ryvD6SbPzVM",
+        "title": "The Grinding Stone That Sang | A Folk Tale from Nepal",
+        "release": "2026-12-19T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "muna-madan": {
+      "ne": {
+        "id": "FuREFYLXV6Y",
+        "title": "मानिस ठूलो दिलले हुन्छ | Muna Madan Ko Katha",
+        "release": "2026-12-19T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "6h-LvRH9sd8",
+        "title": "इंसान दिल से बड़ा होता है | Muna Madan Ki Kahani",
+        "release": "2026-12-20T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "XBEtx1voFiM",
+        "title": "He Brought Gold From Lhasa, But… | Muna Madan",
+        "release": "2026-12-21T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "gudne-pharsi": {
+      "ne": {
+        "id": "B1btbdL1kL0",
+        "title": "फर्सीभित्र लुकेर बूढी आमा घर फर्किन्! | Budhi Ama Ra Pharsi",
+        "release": "2026-12-21T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "C2QgG5IZXGw",
+        "title": "कद्दू में बैठकर दादी घर लौटीं! | Budhiya Aur Kaddu Ki Kahani",
+        "release": "2026-12-22T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "plOARR92rhQ",
+        "title": "Grandma Rolled Home Inside a Pumpkin! | Funny Folk Tale",
+        "release": "2026-12-23T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "hariti-ajima": {
+      "ne": {
+        "id": "3xfmfx3vwbE",
+        "title": "५०० बच्चाकी आमाले एउटा गुमाइन्… | Hariti Ajima Ko Katha",
+        "release": "2026-12-23T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "TArqnDVO6Qo",
+        "title": "500 बच्चों की माँ ने एक खोया… | Hariti Ki Kahani",
+        "release": "2026-12-24T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "tbRi7YsyprU",
+        "title": "She Had 500 Children and Lost One | Hariti of Swayambhu",
+        "release": "2026-12-25T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "gai-jatra": {
+      "ne": {
+        "id": "Wemk2IUfBZQ",
+        "title": "रानीलाई हँसाउन पूरै सहर सडकमा! | Gai Jatra Ko Katha",
+        "release": "2026-12-25T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "7oppF0loKM4",
+        "title": "रानी को हँसाने के लिए पूरा शहर सड़कों पर! | Gai Jatra Kahani",
+        "release": "2026-12-26T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "R5Y2daLiU74",
+        "title": "The King Who Made His Queen Laugh Again | Gai Jatra Story",
+        "release": "2026-12-27T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "sumnima-paruhang": {
+      "ne": {
+        "id": "yQPVFNPpxTA",
+        "title": "आकाशलाई धर्तीसँग माया बस्यो! | Sumnima Paruhang Ko Katha",
+        "release": "2026-12-27T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "PhHsc0bf6kM",
+        "title": "आसमान को धरती से प्यार हुआ! | Sumnima Paruhang Ki Kahani",
+        "release": "2026-12-28T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "K-HUFvK6JBM",
+        "title": "The Sky Fell in Love With the Earth | Rai Story from Nepal",
+        "release": "2026-12-29T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "ghode-jatra": {
+      "ne": {
+        "id": "88vpTI4_g64",
+        "title": "टुँडिखेलमुनि राक्षस सुतेको छ! | Ghode Jatra Ko Katha",
+        "release": "2026-12-29T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "rd5zs4yZ5wU",
+        "title": "इस मैदान के नीचे राक्षस सोया है! | Ghode Jatra Ki Kahani",
+        "release": "2026-12-30T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "5rPoCVCVOqM",
+        "title": "A Demon Sleeps Under This Field | Ghode Jatra Legend",
+        "release": "2026-12-31T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "taudaha-nag": {
+      "ne": {
+        "id": "xWqslgkds1o",
+        "title": "काठमाडौँ ताल हुँदा तालमा को थियो? | Taudaha Nag Ko Katha",
+        "release": "2026-12-31T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "6woV_qGLR-8",
+        "title": "झील के नीचे आज भी नागराज? | Taudaha Nag Ki Kahani",
+        "release": "2027-01-01T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "LUqEOY_CvwM",
+        "title": "Who Lives Deep Under the Lake? | Taudaha Serpent King",
+        "release": "2027-01-02T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "budhanilkantha": {
+      "ne": {
+        "id": "OvYNwU_obmI",
+        "title": "राजाले यो मूर्ति किन हेर्न हुँदैन? | Budhanilkantha Ko Katha",
+        "release": "2027-01-02T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "St5uuINoGPw",
+        "title": "राजा ये मूर्ति क्यों नहीं देख सकते? | Budhanilkantha Kahani",
+        "release": "2027-01-03T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "Sr5thyfP-fs",
+        "title": "The Sleeping God No King May See | Nepali Legend",
+        "release": "2027-01-04T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "kumari": {
+      "ne": {
+        "id": "JIrpet1Ping",
+        "title": "राजाले सानी केटीलाई किन ढोगे? | Kumari Ko Katha",
+        "release": "2027-01-04T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "9tZGAUK7saY",
+        "title": "राजा ने बच्ची को सिर क्यों झुकाया? | Kumari Ki Kahani",
+        "release": "2027-01-05T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "Qsy1IlFiYjA",
+        "title": "Why the King Bowed to a Little Girl | Living Goddess",
+        "release": "2027-01-06T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "kasthamandap": {
+      "ne": {
+        "id": "MwmdI8CT9q0",
+        "title": "एउटै रूखबाट बन्यो पूरै घर! | Kasthamandap Ko Katha",
+        "release": "2027-01-06T19:45:00+05:45",
         "seconds": null
       }
     }
