@@ -659,6 +659,338 @@
         "title": "एउटै रूखबाट बन्यो पूरै घर! | Kasthamandap Ko Katha",
         "release": "2027-01-06T19:45:00+05:45",
         "seconds": null
+      },
+      "hi": {
+        "id": "MNa4UTo7eBc",
+        "title": "एक पेड़ से बना पूरा घर! | Kasthamandap Ki Kahani",
+        "release": "2027-01-07T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "L7-S1AFSBmE",
+        "title": "A Whole House From One Tree | How Kathmandu Got Its Name",
+        "release": "2027-01-08T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "machhindranath": {
+      "ne": {
+        "id": "2giB8SP8p5I",
+        "title": "बाह्र वर्ष पानी किन परेन? | Machhindranath Ko Katha",
+        "release": "2027-01-08T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "HMl_T4SxHX0",
+        "title": "बारह साल बारिश क्यों नहीं हुई? | Machhindranath Ki Kahani",
+        "release": "2027-01-09T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "-asqm3YarMQ",
+        "title": "No Rain for 12 Years… Then a Bee | Machhindranath Legend",
+        "release": "2027-01-10T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "dolakha-bhimsen": {
+      "ne": {
+        "id": "UzQBId0iGu8",
+        "title": "भगवानलाई किन पसिना आउँछ? | Dolakha Bhimsen Katha",
+        "release": "2027-01-10T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "8dW7Qj7LIvs",
+        "title": "पसीना बहाने वाले भगवान! | Dolakha Bhimsen Ki Kahani",
+        "release": "2027-01-11T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "LwMpSwi67m0",
+        "title": "The God Who Sweats Before Trouble | Dolakha Bhimsen",
+        "release": "2027-01-12T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "manjushree": {
+      "ne": {
+        "id": "khmP28vl218",
+        "title": "चोभारको डाँडा किन काटियो? | Manjushree Ko Katha",
+        "release": "2027-01-12T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "RddLyVgrbFI",
+        "title": "चोभार की पहाड़ी क्यों काटी गई? | Manjushree Ki Kahani",
+        "release": "2027-01-13T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "TE8gXrvHp2E",
+        "title": "The Sword That Drained a Lake | Kathmandu Valley Legend",
+        "release": "2027-01-14T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "gosaikunda": {
+      "ne": {
+        "id": "9qCvNhcWNdI",
+        "title": "गोसाइँकुण्ड कसरी बन्यो? | Gosaikunda Katha | शिवरात्रि",
+        "release": "2027-01-14T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "JqHp4QmNoGk",
+        "title": "त्रिशूल से बनी झील! | Gosaikunda Ki Kahani",
+        "release": "2027-01-15T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "Wp63W7igjdQ",
+        "title": "Where Shiva Struck the Mountain | Gosaikunda Legend",
+        "release": "2027-01-16T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "pashupatinath": {
+      "ne": {
+        "id": "1-00Jw5kNiQ",
+        "title": "ढिस्कोमुनि के थियो? | Pashupatinath Ko Katha",
+        "release": "2027-01-16T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "2Uf1w9UzBH8",
+        "title": "गाय टीले पर दूध क्यों बहाती थी? | Pashupatinath Ki Kahani",
+        "release": "2027-01-17T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "U_6Tf0I3wcM",
+        "title": "What Was Under the Mound? | How Pashupatinath Was Found",
+        "release": "2027-01-18T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "holika-prahlad": {
+      "ne": {
+        "id": "O_gLZuhuu7M",
+        "title": "होली किन मनाइन्छ? | Holika Prahlad Ko Katha",
+        "release": "2027-01-18T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "0me1CP-LpK4",
+        "title": "होली क्यों मनाते हैं? | Holika Prahlad Ki Kahani",
+        "release": "2027-01-19T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "TDEQ4JHtU3I",
+        "title": "The Fire That Would Not Burn | Holika and Prahlad",
+        "release": "2027-01-20T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "swasthani": {
+      "ne": {
+        "id": "j0oSqV_QsEs",
+        "title": "आमाले दियो कहिल्यै निभ्न दिइनन् | Swasthani Ko Katha",
+        "release": "2027-01-20T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "-mXgcWiBalY",
+        "title": "माँ ने दीया कभी बुझने नहीं दिया | Swasthani Ki Kahani",
+        "release": "2027-01-21T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "6D4MeG4j7gI",
+        "title": "She Never Let the Lamp Go Out | The Swasthani Story",
+        "release": "2027-01-22T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "bagh-bhairab": {
+      "ne": {
+        "id": "oK3c78-IIkM",
+        "title": "माटोको बाघ जिउँदो भयो! | Bagh Bhairab Ko Katha",
+        "release": "2027-01-22T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "ha-GLFwmV-I",
+        "title": "मिट्टी का बाघ ज़िंदा हो गया! | Bagh Bhairab Ki Kahani",
+        "release": "2027-01-23T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "gufXFzL3h08",
+        "title": "The Clay Tiger That Came Alive | Bagh Bhairab Legend",
+        "release": "2027-01-24T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "halesi-bhasmasur": {
+      "ne": {
+        "id": "cs7YUxmvO4Y",
+        "title": "छोयो कि खरानी! शिव किन भाग्नुभयो? | Halesi Ko Katha",
+        "release": "2027-01-24T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "OnAQ4htV2KQ",
+        "title": "छूते ही राख! शिव जी क्यों भागे? | Bhasmasur Ki Kahani",
+        "release": "2027-01-25T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "nlG-HjiBkbE",
+        "title": "The Demon Who Copied a Dance | Halesi Cave Legend",
+        "release": "2027-01-26T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "gorakhnath-dahi": {
+      "ne": {
+        "id": "zcsxOlPvOuw",
+        "title": "एक कचौरा दहीले राजा बनायो! | Gorakhnath Ko Katha",
+        "release": "2027-01-26T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "Q31I3Gsgx1s",
+        "title": "दही की एक कटोरी ने राजा बना दिया! | Gorakhnath Ki Kahani",
+        "release": "2027-01-27T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "tIC5iK-mEm0",
+        "title": "The Bowl of Curd That Chose a King | Legend from Gorkha",
+        "release": "2027-01-28T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "phoksundo": {
+      "ne": {
+        "id": "hTfeMaLrfH8",
+        "title": "एउटा झूटले पूरै गाउँ डुबायो! | Phoksundo Tal Ko Katha",
+        "release": "2027-01-28T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "nRKmz-yYsd4",
+        "title": "एक झूठ ने पूरा गाँव डुबा दिया! | Phoksundo Jheel Ki Kahani",
+        "release": "2027-01-29T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "h7xQKnWW3ws",
+        "title": "One Lie Sank a Whole Village | Phoksundo Lake Legend",
+        "release": "2027-01-30T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "kaal-bhairav": {
+      "ne": {
+        "id": "ExLz4Lyoj-4",
+        "title": "यो भगवानको अगाडि झूट बोल्नुहुन्न! | Kaal Bhairav Ko Katha",
+        "release": "2027-01-30T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "3U8SK-HhFz4",
+        "title": "इन भगवान के सामने झूठ मत बोलना! | Kaal Bhairav Ki Kahani",
+        "release": "2027-01-31T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "rJFKXF9H4MI",
+        "title": "Never Lie in Front of This God | Kaal Bhairav Legend",
+        "release": "2027-02-01T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "janakpur-sita": {
+      "ne": {
+        "id": "Rvqma4j_Ir4",
+        "title": "हलो जोत्दा माटोमुनि बच्चा भेटियो! | Sita Ko Katha",
+        "release": "2027-02-01T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "IKuUVpZawAs",
+        "title": "हल चलाते हुए मिट्टी में मिली बच्ची! | Sita Ki Kahani",
+        "release": "2027-02-02T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "3SK6M84Dp1k",
+        "title": "A Baby Found Under the Earth | The Story of Sita, Janakpur",
+        "release": "2027-02-03T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "siddhartha-hans": {
+      "ne": {
+        "id": "AnBnc1mTTgc",
+        "title": "हानेकोको कि बचाउनेको? हाँस कसको? | Siddhartha Ko Katha",
+        "release": "2027-02-03T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "cTFMWqdl7SE",
+        "title": "हंस किसका? मारने वाले का या बचाने वाले का? | Siddhartha",
+        "release": "2027-02-04T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "X8RAEPby5zA",
+        "title": "Whose Swan Is It? | Young Buddha Story for Kids",
+        "release": "2027-02-05T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "nyatapola": {
+      "ne": {
+        "id": "06RjK5FE-Wk",
+        "title": "भुइँचालोमा पनि यो मन्दिर किन ढलेन? | Nyatapola Ko Katha",
+        "release": "2027-02-05T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "zNQ3Og48e9k",
+        "title": "भूकंप में भी ये मंदिर क्यों नहीं गिरा? | Nyatapola Ki Kahani",
+        "release": "2027-02-06T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "gRZVlA-t3k8",
+        "title": "Why This Temple Never Fell in an Earthquake | Nyatapola",
+        "release": "2027-02-07T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "krishna-mandir": {
+      "ne": {
+        "id": "JtnFOJYCUL0",
+        "title": "सपनामा कृष्ण आए, र मन्दिर बन्यो! | Krishna Mandir Ko Katha",
+        "release": "2027-02-07T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "ANWAfAA993Q",
+        "title": "राजा के सपने में आए कृष्ण, और बना मंदिर! | Krishna Mandir",
+        "release": "2027-02-08T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "WT-UiHqxr1I",
+        "title": "The Temple Built From a King's Dream | Krishna Mandir, Patan",
+        "release": "2027-02-09T04:45:00+05:45",
+        "seconds": null
       }
     }
   }
