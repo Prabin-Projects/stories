@@ -992,6 +992,106 @@
         "release": "2027-02-09T04:45:00+05:45",
         "seconds": null
       }
+    },
+    "manakamana": {
+      "ne": {
+        "id": "tzADadCEJgE",
+        "title": "हलो लाग्यो, ढुङ्गाबाट दूध बग्यो! | Manakamana Ko Katha",
+        "release": "2027-02-09T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "oaVvhwMp4KM",
+        "title": "हल लगा, पत्थर से दूध बहा! | Manakamana Ki Kahani",
+        "release": "2027-02-10T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "mrl2Ccs-ZHE",
+        "title": "Milk Flowed From a Stone | The Legend of Manakamana",
+        "release": "2027-02-11T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "tiji": {
+      "ne": {
+        "id": "ScaKsSs1hio",
+        "title": "राक्षसले पानी चोर्‍यो, छोराले फर्कायो! | Tiji Ko Katha",
+        "release": "2027-02-11T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "_7SqWhHqRSQ",
+        "title": "राक्षस ने पानी चुराया, बेटे ने लौटाया! | Tiji Ki Kahani",
+        "release": "2027-02-12T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "kHzfH7NHQmI",
+        "title": "A Demon Stole the Water, His Son Brought It Back | Tiji",
+        "release": "2027-02-13T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "lumbini": {
+      "ne": {
+        "id": "vIHpoQSMCVU",
+        "title": "सात पाइलामा सात कमल फुले! | Buddha Janma Ko Katha",
+        "release": "2027-02-13T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "IsiESkrMpAg",
+        "title": "सात क़दम, सात कमल! | Lumbini Ki Kahani",
+        "release": "2027-02-14T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "izJAzx2arfw",
+        "title": "Seven Steps, Seven Lotuses | The Buddha's Birth in Lumbini",
+        "release": "2027-02-15T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "ramgram-hatti": {
+      "ne": {
+        "id": "rpWkxkzgeIo",
+        "title": "जङ्गली हात्तीले सफा गर्ने स्तूप! | Ramgram Ko Katha",
+        "release": "2027-02-15T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "qdAmPdqRiFI",
+        "title": "जंगली हाथी जिस स्तूप को साफ़ करते थे! | Ramgram Ki Kahani",
+        "release": "2027-02-16T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "o6NHYxEG4k0",
+        "title": "Wild Elephants Guarded This Stupa | Ramagrama, Nepal",
+        "release": "2027-02-17T04:45:00+05:45",
+        "seconds": null
+      }
+    },
+    "miyolangsangma": {
+      "ne": {
+        "id": "vDzEWoOs1KA",
+        "title": "सगरमाथाको टुप्पोमा बस्ने देवी! | Miyolangsangma Ko Katha",
+        "release": "2027-02-17T19:45:00+05:45",
+        "seconds": null
+      },
+      "hi": {
+        "id": "AApY3j5JS5s",
+        "title": "एवरेस्ट की चोटी पर रहने वाली देवी! | Sherpa Devi Ki Kahani",
+        "release": "2027-02-18T21:00:00+05:45",
+        "seconds": null
+      },
+      "en": {
+        "id": "_2gCwuio4CI",
+        "title": "The Goddess Who Lives on Top of Everest | Sherpa Legend",
+        "release": "2027-02-19T04:45:00+05:45",
+        "seconds": null
+      }
     }
   }
 }
